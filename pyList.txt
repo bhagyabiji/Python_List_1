@@ -101,9 +101,105 @@ Python - REMOVE List Items
           del thislist[0]
           print(thislist)
 
+Loop Through a List
+-------------------
+
+for Loop
+--------
+- By using for Loop
+    eg:- list1 = ["apple","banana","orange"]
+         for x in list1:
+           print(x)
+
+Loop Through the Index Numbers
+-----------------------------
+- range() and len() methods are used.
+    eg: list11 = ["apple","banana","orange"]
+        for i in range(len(list11)):
+            print(list11[i])
+    
+while Loop
+----------
+- Use the len() function to determine the length of the list, then start at 0 and loop your way through the list items by referring to their indexes.
+- increase the index by 1 after each iteration.
+    eg: list11 = ["apple","banana","orange"]
+    i = 0
+    while i < len(list11):
+        print(list11[i])
+        i++
+
+Python - List Comprehension
+---------------------------
+- offers a shorter syntax when you want to create a new list based on the values of an existing list.
+    eg: thislist = ["apple","banana", "orange", "kiwi"]
+        newList = []
+        for i in thislist:
+            if 'a' in i:
+                newList.append(i)
+        
+        print(newList)
+
+        - To make it shorter or List Comprehension
+            thislist = ["apple","banana", "orange", "kiwi"]
+            newList = [x for i in thislist if "a" in x]
+            print(newList)
 
 
+Syntax  
+------
+newlist = [expression for item in iterable if condition == True]   {will return a new list}
 
+SORT
+----
+sort() - sort the list, alphabetically, ascending by default 
+ for sort in descending order -> sort(reverse= True)
+- case sensitive by default
+- to make case insensitive 
+    sort(key = str.lower)
+
+> to reverse the order of the list use reverse() method
+    listname.reverse()
+ 
+
+Copy Lists
+----------
+- copy() method is used
+    eg:- thislist = ["apple", "banana", "cherry"]
+          mylist = thislist.copy()
+          print(mylist)
+    
+    OR
+
+- list() method
+        eg:- thislist = ["apple", "banana", "cherry"]
+        mylist = list(thislist)
+        print(mylist)
+
+    OR
+
+- use slice operator :
+    eg: thislist = ["apple", "banana", "cherry"]
+    mylist = thislist[:]
+    print(mylist)
+
+
+Join Two Lists
+--------------
+- by using the + operator.
+    eg: list1 = ["a", "b", "c"]
+        list2 = [1, 2, 3]
+        list3 = list1 + list2
+        print(list3)
+
+- Another way to join two lists is by appending all the items from list2 into list1, one by one
+    eg: list1 = ["a", "b" , "c"]
+        list2 = [1, 2, 3]
+        for x in list2:
+          list1.append(x)
+
+        print(list1)
+
+- extend() can also be used
 
 
 

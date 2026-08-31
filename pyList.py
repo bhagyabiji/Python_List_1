@@ -62,4 +62,97 @@ thislist = ["apple", "banana", "cherry"]
 thislist.clear()
 print(thislist)
 
+# Loop Through a List
+# -------------------
+print("\n-----------Loop Through a List---------------")
+
+print("\n-----------For Loop---------------")
+list1 = ["john", "navya", "kevin", "bhagya"]
+for x in list1:
+    print(x)
+
+print("--------------------------")
+
+#loopin the list by index number
+for i in range(len(cars)):
+    print(cars[i])
+
+print("\n-----------while Loop---------------")
+a = 0
+while a < len(cars):
+    print(cars[a])
+    a = a+1
+
+print("\n----------- list comprehension---------------")
+
+newlist = []
+for m in cars:
+  if "a" in m:
+    newlist.append(m)
+print(newlist)
+
+# list comprehension way
+names = ["appu", "manu", "veni", "ridhi"]
+newList = [x for x in names if 'a' in x]
+print(newList)
+
+#only accepts item that are not apple
+fruits = ["apple", "banana","orange","kiwi"]
+newFruit = [x for x in fruits if x!= "apple"]
+print(newFruit)
+
+#accepts only numbers lower that 5
+numbers = [21,3,29,45,33,10,2]
+newNumb = [x for x in numbers if x<5]
+print(newNumb)
+
+#set the values in the newlist to uppercase
+newFruit = [x.upper() for x in newFruit]
+print(newFruit)
+
+#set all values in the new list to 'hello'
+newFruit = ['hello' for x in newFruit ]
+print(newFruit)
+
+#return orange instead of banana
+frts = ["guava","apple","chico", "banana","lemon","kiwi"]
+newLst = [x if x!='banana' else 'orange' for x in frts]
+print(newLst)
+
+#sort the list
+frts.sort()
+print(frts)
+
+numbers.sort()
+print(numbers)
+
+#sort descending
+frts.sort(reverse= True)
+print(frts)
+
+numbers.sort(reverse= True)
+print(numbers)
+
+names.reverse()
+print(names)
+
+
+newfrts = frts.copy()
+print(newfrts)
+
+nme = list(names)
+print(nme)
+
+num = numbers[:]
+print(num)
+
+# To join two lists- using + operator
+l3 = nme + num
+print(l3)
+
+# To join two lists- using append()
+for x in frts:
+   fruits.append(x)
+print(fruits)
+
 
