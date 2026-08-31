@@ -78,6 +78,28 @@ Change Item Value - To change the value of a specific item, refer to the index n
     print(thislist)
     
 
+Python - REMOVE List Items
+--------------------------
+
+> remove() 
+    - removes the specified item.
+    - If there are more than one item with the specified value, the remove() method removes the first occurrence
+      eg:- thislist = ["apple", "banana", "cherry"]
+           thislist.remove("banana")
+           print(thislist)
+    
+> pop()   
+    - remove specific index 
+    - use pop() method 
+        eg: listname.pop("indexNo")
+            - if not specify the index, it will remove the last item 
+
+> del 
+        - if specifies the index, it removes the specifies item
+        - if index is not specified, will delete the list.
+          eg: thislist = ["apple", "banana", "cherry"]
+          del thislist[0]
+          print(thislist)
 
 
 
